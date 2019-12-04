@@ -39,8 +39,10 @@ Features:-
 
 
 https://select2.org/
+
 https://www.sitepoint.com/jquery-select-box-components-chosen-vs-select2/
 
 ## Semantic UI React 
 https://react.semantic-ui.com/
+
 https://react.semantic-ui.com/modules/dropdown/
